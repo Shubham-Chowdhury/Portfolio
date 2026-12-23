@@ -1,75 +1,106 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# SHUBHAM CHOWDHURY
 
-Currently, two official plugins are available:
+### AI & ML Engineer Portfolio — Interactive WebGL Hero & Minimalist Dark Interface
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[![Live Demo](https://img.shields.io/badge/Live-shubham--chowdhury.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shubham-chowdhury.vercel.app/)
+[![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![WebGL](https://img.shields.io/badge/WebGL-Shader_Hero-FFFFFF?style=for-the-badge&logo=webgl&logoColor=black)](#architecture)
 
-## React Compiler
+*A dark-mode engineering portfolio built with React 19, TypeScript, Tailwind CSS v4, and a custom WebGL refractive glass torus shader.*
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[Live Website](https://shubham-chowdhury.vercel.app/) · [Featured Projects](#featured-projects) · [Architecture](#architecture) · [Quick Start](#quick-start)
 
-## Expanding the ESLint configuration
+</div>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Overview
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+This repository powers my personal engineering portfolio at **[shubham-chowdhury.vercel.app](https://shubham-chowdhury.vercel.app/)**. Designed with a monochrome, high-contrast aesthetic, it presents my academic background, algorithmic C++ foundation, and production-focused AI/ML and embedded systems work in a structured, scannable layout.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- **Interactive WebGL Hero**: Custom GLSL fragment/vertex shader rendering a refractive chromatic glass torus over bold display typography.
+- **10-Line Architecture Narratives**: Expandable technical breakdowns for every featured project covering system goals, hardware/software boundaries, verification, and outcomes.
+- **Single-Page Section Flow**: Smooth navigation across *About*, *Education*, *Tech Stack*, *DSA Journey*, *Projects*, *Achievements*, *CV Download*, and *Contact*.
+- **Zero-Bloat Frontend**: Static React + Vite bundle deployed continuously on Vercel with custom `S` monogram SVG branding.
 
+---
+
+## Featured Projects
+
+| Project | Domain | Core Stack | Repository |
+| :--- | :--- | :--- | :--- |
+| **SpeedSense AI** | Embedded AI & Computer Vision | Python, C++, YOLOv8, Raspberry Pi, ESP32, PlatformIO | [SpeedSense-EV](https://github.com/Shubham-Chowdhury/SpeedSense-EV) |
+| **CallForRescue** | Agentic AI & Evacuation Intelligence | Python, FastAPI, React 19, TypeScript, Gemini API, MapLibre, SQLite | [CallForRescue](https://github.com/Shubham-Chowdhury/CallForRescue) |
+| **Hydra** | Explainable Multi-Agent AI | Python, FastAPI, React 19, TypeScript, Tailwind CSS, NetworkX, ONNX | [Hydra](https://github.com/Shubham-Chowdhury/Hydra) |
+
+---
+
+## Architecture
+
+```text
+Portfolio-v2/
+├── index.html                  # Entry point, Google Fonts (Inter, Outfit, JetBrains Mono), S-logo favicon
+├── public/
+│   ├── favicon.svg             # Minimalist dark-mode S monogram SVG
+│   ├── Shubham-Chowdhury-CV.pdf# Downloadable resume
+│   ├── certificates/           # Verified certification previews
+│   └── projects/               # Project preview assets
+└── src/
+    ├── App.tsx                 # Main single-page composition
+    ├── index.css               # Tailwind CSS v4 configuration & theme tokens
+    └── components/
+        ├── Hero.tsx            # Custom WebGL refractive torus canvas
+        ├── Navbar.tsx          # Responsive pill navigation + mobile drawer + CV download
+        ├── About.tsx           # Profile summary, academic metrics & focus pillars
+        ├── Education.tsx       # Academic history & coursework progress
+        ├── TechStack.tsx       # Categorized languages, frameworks, AI & embedded tools
+        ├── DSAJourney.tsx      # 7-stage C++ algorithmic learning roadmap
+        ├── Projects.tsx        # Accordion project cards with 10-line technical breakdowns
+        ├── Achievements.tsx    # Certifications modal viewer & hackathon milestones
+        └── Contact.tsx         # Direct email copy/send actions & social links
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Tech Stack
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- **Core**: React 19, TypeScript, Vite 8
+- **Styling & Motion**: Tailwind CSS v4 (`@tailwindcss/vite`), Framer Motion, `lucide-react`, `react-icons`
+- **Graphics**: Custom WebGL2 / WebGL shader pipeline (`Hero.tsx`)
+- **Deployment**: Vercel (`main` branch auto-deploy)
 
+---
+
+## Quick Start
+
+```powershell
+# 1. Clone the repository
+git clone https://github.com/Shubham-Chowdhury/Portfolio-v2.git
+cd Portfolio-v2
+
+# 2. Install dependencies
+npm install
+
+# 3. Start local development server
+npm run dev
 ```
+
+### Production Build
+
+```powershell
+npm run build
+npm run preview
+```
+
+---
+
+<div align="center">
+
+**[shubham-chowdhury.vercel.app](https://shubham-chowdhury.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/shubham-141013-chowdhury/)** · **[GitHub](https://github.com/Shubham-Chowdhury)**
+
+</div>

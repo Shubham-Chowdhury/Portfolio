@@ -43,7 +43,7 @@ This repository powers my personal engineering portfolio at **[shubham-chowdhury
 ## Architecture
 
 ```text
-Portfolio-v2/
+Portfolio/
 ├── index.html                  # Entry point, Google Fonts (Inter, Outfit, JetBrains Mono), S-logo favicon
 ├── public/
 │   ├── favicon.svg             # Minimalist dark-mode S monogram SVG
@@ -80,8 +80,8 @@ Portfolio-v2/
 
 ```powershell
 # 1. Clone the repository
-git clone https://github.com/Shubham-Chowdhury/Portfolio-v2.git
-cd Portfolio-v2
+git clone https://github.com/Shubham-Chowdhury/Portfolio.git
+cd Portfolio
 
 # 2. Install dependencies
 npm install
